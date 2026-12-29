@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Timetable</title>
+</head>
+<body>
+<center>
+
+    <img src="https://sasi.ac.in/uploads/white-label/63597badd0f9f6998c4928f1.png.webp" width="700" height="150"
+         alt="College Logo">
+
+</center>
+<h2 align="center">Department of Computer Science & Engineering</h2>
+<h3 align="center">ACADEMIC YEAR 2025-2026 EVEN SEMESTER</h3>
+<h3 align="center">TIME TABLE</h3>
+
+<p>
+Program: B.Tech (CSE) 
+Semester: IV 
+Section: A 
+</p>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+
+<tr>
+    <th>DAY</th>
+    <th>1</th>
+    <th>2</th>
+    <th rowspan="8">B<br>R<br>E<br>A<br>K</th>
+    <th>3</th>
+    <th>4</th>
+    <th rowspan="8">L<br>U<br>N<br>C<br>H<br><br>B<br>R<br>E<br>A<br>K</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+</tr>
+
+<tr>
+    <th>TIME</th>
+    <th>09:00-09:55</th>
+    <th>09:55-10:50</th>
+    <th>11:00-11:55</th>
+    <th>11:55-12:50</th>
+    <th>01:45-02:40</th>
+    <th>02:40-03:35</th>
+    <th>03:35-04:30</th>
+</tr>
+
+<tr>
+    <th>MONDAY</th>
+    <td>SE</td>
+    <td>OS</td>
+    <td>LIB/SEM</td>
+    <td>DBMS</td>
+    <td>P&S</td>
+    <td>MEFA</td>
+    <td>RH/COU</td>
+</tr>
+
+<tr>
+    <th>TUESDAY</th>
+    <td colspan="2">OS/DBMS LAB (23103)</td>
+    <td colspan="2">TLP (23103)</td>
+    <td>DBMS/NCC</td>
+    <td>OS/NCC</td>
+    <td>SE/NCC</td>
+</tr>
+
+<tr>
+    <th>WEDNESDAY</th>
+    <td>DBMS</td>
+    <td>P&S</td>
+    <td>SE</td>
+    <td>OS</td>
+    <td colspan="2">DT&I (23103)</td>
+    <td>SPO</td>
+</tr>
+
+<tr>
+    <th>THURSDAY</th>
+    <td colspan="2">DBMS/OS LAB (23003)</td>
+    <td colspan="2">TLP (23003)</td>
+    <td>SE</td>
+    <td>MEFA</td>
+    <td>P&S</td>
+</tr>
+
+<tr>
+    <th>FRIDAY</th>
+    <td>MEFA</td>
+    <td>OS</td>
+    <td>DBMS</td>
+    <td>P&S</td>
+    <td>FSD</td>
+    <td colspan="2">FSD LAB (23103)</td>
+</tr>
+
+<tr>
+    <th>SATURDAY</th>
+    <td>DT&I</td>
+    <td>MEFA</td>
+    <td>TLP (23003)</td>
+    <td></td>
+    <td>SE</td>
+    <td>DBMS</td>
+    <td>OS</td>
+</tr>
+
+</table>
+
+</body>
+</html>
